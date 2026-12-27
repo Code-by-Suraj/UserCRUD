@@ -1,0 +1,12 @@
+.app-header {
+  background: #1e3a8a;
+  color: white;
+  padding: 22px 28px;
+}
+.app-header h1 {
+  margin-bottom: 5px;
+}
+.app-header p {
+  margin: 0;
+  opacity: 0.85;
+}
